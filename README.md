@@ -22,18 +22,18 @@ Lai sāktu jaunu izmēģināt spēlētājs nospiestu “Play Again”, ja viņi 
 5. Ja spēlētājs nevar ievietot vairāk tetromīnu dēlī, viņi zaudē
 
 ## Vadība
-| darbība | poga | rezultāts |
+| Darbība | Poga | Rezultāts |
 | ------ | ---- | ------- |
-| Nospiediet pogu | Atskaņot | sāk spēli |
-| Nospiediet pogu | Escape | pauzē spēli, atverot izvēlni |
-| Nospiediet pogu | Restartēt | restartē spēli |
-| Nospiediet pogu | Iestatījumi | atver iestatījumus |
-| Nospiediet pogu | Beidziet... aizver spēli |
+| Nospiediet pogu | Atskaņot | Sāk spēli |
+| Nospiediet pogu | Escape | Pauzē spēli, atverot izvēlni |
+| Nospiediet pogu | Restartēt | Testartē spēli |
+| Nospiediet pogu | Iestatījumi | Atver iestatījumus |
+| Nospiediet pogu | Beidziet | Aizver spēli |
 | Nospiediet pogu | D/labā bultiņa | Pārvieto gabalu pa labi |
 | Nospiediet pogu | A/kreisā bultiņa | Pārvieto gabalu pa kreisi |
 | Nospiediet pogu | S/lejupvērstā bultiņa | Pārvieto gabalu uz leju |
-| Nospiediet pogu | E/labais klikšķis | pagriež gabalu pulksteņrādītāja virzienā |
-| Nospiediet pogu | Q/Kreisais klikšķis | pagriež gabalu pretēji pulksteņrādītāja virzienam |
+| Nospiediet pogu | E/labais klikšķis | Pagriež gabalu pulksteņrādītāja virzienā |
+| Nospiediet pogu | Q/Kreisais klikšķis | Pagriež gabalu pretēji pulksteņrādītāja virzienam |
 
 D. Spēles objekti un mehānikas
 
