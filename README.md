@@ -23,7 +23,7 @@ Lai sāktu jaunu mēģinājumu spēlētājs nospiestu “Play Again”, ja viņi
 
 ## Vadība
 | Darbība | Poga | Rezultāts |
-| ------ | ---- | ------- |
+| ------- | ---- | --------- |
 | Nospiediet pogu | Play | Sāk spēli |
 | Nospiediet pogu | Escape | Pauzē spēli, atverot izvēlni |
 | Nospiediet pogu | Restart | Testartē spēli |
@@ -91,9 +91,22 @@ Cikls kāmēr spēlētājs spēlē:
 
 ### Izstrādāšanas posmi
 1. Grafikas taisīšana
-  - Sasniedzamais rezultāts - lai es varētu zīmēt tetrominos uz ekrāna
+  * Sasniedzamais rezultāts - lai es varētu zīmēt tetrominos uz ekrāna
 2. Tetromino pārvietošana un uzstadīšana
-  - Sasniedzamais rezultāts - lai es varētu pārvietot tetrominos
-3. Rindu noņemšana, zaudēšanas logika, punktu uzskaitīšana, augstāka rezultāta saglabāšana
-  - Sasniedzamais rezultāts - Gatavs MVP
+  * Sasniedzamais rezultāts - lai es varētu pārvietot tetrominos
+3. Rindu noņemšana, zaudēšanas logika, punktu uzskaitīšana
+  * Sasniedzamais rezultāts - Gatavs **MVP**
 
+### Papildus idejas
+* Augstāka rezultāta saglabāšana
+* Spēja ieslīdēt/pagriezt tetrominos vietā pēdējā sekundē
+
+## Testi
+| Testa Nr | Situācija | Spēlētāja darbība | Sagaidāmais rezultāts |
+| -------- | --------- | ----------------- | --------------------- |
+| 1. | Tetromino atrodas nevelāmā pozīcijā | Spēlētājs uzspiež `A` vai `D` | Tetromino pārvietojas pa kreisi vai pa labi, atkarībā no uzspiestas pogas |
+| 2. | Tetromino saduras ar cito jau uzstāto tetramino | Spēlētājs gaida tetromino apstāšanu un jauno tetromino augšā | Tetromino apstājās un kļūst par daļu no kolizijas, jauna tetromino parādās augšā |
+| 3. | Tetromino pabeidz rindu | Spēlētājs gaida noņemto rindu un savus punktus | Pabeigta rinda tiek noņemta un spēlētājam ir pieskaitīti punkti par to |
+
+## Avoti
+[**Tetris**](https://play.tetris.com)
