@@ -9,10 +9,10 @@ Spēle ir piemērota visiem vecumiem.
 Es varu vienkāršot spēli, noņemot spēju ieslīdēt/pagriezt gabalus vietā pēdējā sekundē.
 
 ## Mērķis un noteikumi
-Spēlētājam ir jāpārspēj viņu augstais rezultāts.
-Spēlētājs var iegūt punktus, noņemot gabalu rindas no galda. Jo vairāk rindu tiek noņemtas uzreiz, jo vairāk punktu spēlētājs saņem.
-Vienīgais rezultāts ir zaudējums, tomēr, jo vairāk punktus spēlētājs gūst pirms zaudēt labāk.
-Lai sāktu jaunu izmēģināt spēlētājs nospiestu “Play Again”, ja viņi ir zaudējuši vai “Escape” → “Restart”, ja viņi pašlaik spēlē.
+Spēlētājam ir jāpārspēj viņu augstākais rezultāts.
+Spēlētājs var iegūt punktus, noņemot rindas no spēles laukuma. Jo vairāk rindu tiek noņemtas uzreiz, jo vairāk punktu spēlētājs saņem.
+Vienīgais rezultāts ir zaudējums, tomēr, jo vairāk punktus spēlētājs gūst pirms zaudēt, jo labāk.
+Lai sāktu jaunu mēģinājumu spēlētājs nospiestu “Play Again”, ja viņi ir zaudējuši vai “Escape” → “Restart”, ja viņi pašlaik spēlē.
 
 ## Spēlēšanas cikls
 1. Nospiediet “Play”
@@ -24,19 +24,23 @@ Lai sāktu jaunu izmēģināt spēlētājs nospiestu “Play Again”, ja viņi 
 ## Vadība
 | Darbība | Poga | Rezultāts |
 | ------ | ---- | ------- |
-| Nospiediet pogu | Atskaņot | Sāk spēli |
+| Nospiediet pogu | Play | Sāk spēli |
 | Nospiediet pogu | Escape | Pauzē spēli, atverot izvēlni |
-| Nospiediet pogu | Restartēt | Testartē spēli |
-| Nospiediet pogu | Iestatījumi | Atver iestatījumus |
-| Nospiediet pogu | Beidziet | Aizver spēli |
+| Nospiediet pogu | Restart | Testartē spēli |
+| Nospiediet pogu | Settings | Atver iestatījumus |
+| Nospiediet pogu | Quit | Aizver spēli |
 | Nospiediet pogu | D/labā bultiņa | Pārvieto gabalu pa labi |
 | Nospiediet pogu | A/kreisā bultiņa | Pārvieto gabalu pa kreisi |
 | Nospiediet pogu | S/lejupvērstā bultiņa | Pārvieto gabalu uz leju |
 | Nospiediet pogu | E/labais klikšķis | Pagriež gabalu pulksteņrādītāja virzienā |
 | Nospiediet pogu | Q/Kreisais klikšķis | Pagriež gabalu pretēji pulksteņrādītāja virzienam |
 
-D. Spēles objekti un mehānikas
+## Spēles objekti un kolīzijas
+7 dažādi tetraminoi - tie nokrīt, līdz tie sasniedz zemi vai citus tetraminous
+Krītot blokam, var konstatēt sadursmi starp to, pārējiem jau novietotajiem tetromīniem un zemi
 
-    Tabulā apraksti vismaz 3 objektu veidus: objekts, tā uzdevums un uzvedība vai mijiedarbība ar citiem objektiem.
-    Sarakstā nosauc 3–5 galvenās spēles mehānikas.
-    Precīzi paskaidro vismaz vienu sadursmes situāciju un tās sekas.
+## Game loop
+1. Tetraminous krīt uz leju, lai apakšā kuģa
+2. Kad tie pieskaras zemei vai citiem tetromīniem, tie kļūst nekustīgi
+3. Ja rinda tiek aizpildīta pilnībā, tā tiek noņemta
+4. Kad tabulā vairs nevar ievietot tetraminous, spēlētājs zaudē
