@@ -46,7 +46,7 @@ Krītot blokam, var konstatēt sadursmi starp to, pārējiem jau novietotajiem t
 4. Kad tabulā vairs nevar ievietot tetraminous, spēlētājs zaudē
 
 ## Spēles ekrāna makets
-<img width="1920" height="1080" alt="8107Um01dWL" src="https://github.com/user-attachments/assets/4847d626-b68e-4b20-a8c3-7b16d538fcb6" />
+![Tretris laukums]<img width="1920" height="1080" alt="8107Um01dWL" src="https://github.com/mkonnov33/tretris/blob/main/8107Um01dWL.png" />
 
 ## Īss tehniskais plāns C++
 Spēli plāno izstrādāt C++ valodā  
@@ -100,6 +100,7 @@ Cikls kāmēr spēlētājs spēlē:
 ### Papildus idejas
 * Augstāka rezultāta saglabāšana
 * Spēja ieslīdēt/pagriezt tetrominos vietā pēdējā sekundē
+* Kādu tvistu, lai būtu origināls produkts
 
 ## Testi
 | Testa Nr | Situācija | Spēlētāja darbība | Sagaidāmais rezultāts |
